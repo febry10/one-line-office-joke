@@ -6,54 +6,79 @@ Competition: u-pucuys-one-line-office-joke-laugh-off-6a6d93c1
 The program writes exactly ONE single-line office joke (1-200 characters)
 to $OUTPUT_PATH (default /output/entry.txt).
 
-Candidate jokes, scored 0-5 against the kit's judge criteria
-(most important first):
-  1. Office life at its centre (meeting / manager / deadline / cubicle / commute)
-  2. Earns a real laugh on first read — repeatable by the coffee machine
-  3. Fresh twist a practised reader of office jokes has NOT met before
-     (no recycled printer / meeting / Monday punchlines)
-  4. One tight line, every word works, no throat-clearing, no explained punchline
-  5. Speaks to anyone who has sat in an open-plan office this year
+Judge criteria (most important first):
+  C1. One-line joke about office life, with a meeting, a manager, a
+      deadline, a cubicle or a commute at its centre.
+  C2. Earns a real laugh on first read — repeatable by the coffee machine.
+  C3. Fresh twist a practised reader of office jokes has NOT met before
+      (no recycled printer / meeting / Monday punchlines).
+  C4. One tight line, every word works, no throat-clearing, no explained
+      punchline.
+  C5. Speaks to anyone who has sat in an open-plan office this year.
 
-Candidates (score = [c1, c2, c3, c4, c5], total /25):
-
-  A. "My calendar finally has a free hour, so I've scheduled a meeting
-      to celebrate it."
-     [5, 4, 4, 4, 5] = 22 — strong, but "meeting about meetings" is well worn.
-  B. "Our manager said the deadline was flexible, then scheduled the launch
-      party for the day before it."
-     [5, 3, 3, 4, 4] = 19 — reads more like a complaint than a joke.
-  C. "I hot-desked next to the office fridge and now I know everyone's
-      lunch better than their names."
-     [5, 4, 5, 4, 4] = 22 — vivid and fresh, but the laugh lands softly.
-  D. "The standup lasted 45 minutes because everyone stood up for the part
-      where they said they were blocked."
-     [5, 4, 4, 3, 4] = 20 — funny image, but the wording is loose.
-  E. "My out-of-office reply says I'm away, but my manager still got a
-      read receipt from my soul."
-     [5, 3, 4, 3, 4] = 19 — the "soul" twist is doing all the work.
+REVISER ROUND (mock-judge, tahap UJI) — strict rescore of the builder's
+chosen line F:
   F. "I replied-all to decline the reply-all thread about replying-all."
-     [5, 4, 4, 5, 5] = 23 — WINNER. The joke eats itself: the only way to
-     escape the reply-all thread is to reply-all. Tight (65 chars), zero
-     setup, instantly repeatable, and the self-referential loop is a twist
-     the standard reply-all gag does not have.
-  G. "Our performance review form asks for my biggest achievement, and
-      honestly, it is surviving the performance review form."
-     [5, 4, 4, 4, 4] = 21 — good, but the form-eats-itself gag is familiar.
-  H. "The commute is the only meeting where everyone shows up on time and
-      nobody says a word."
-     [5, 4, 4, 5, 4] = 22 — clean and true, but closer to an observation
-     than a punchline.
+     Builder scored [5, 4, 4, 5, 5] = 23. Strict rescore [5, 3, 3, 5, 5] = 21:
+     the recursion is clever, but reply-all is itself one of the most
+     well-worn office gags, so C3 drops to 3; and the line earns a knowing
+     smile / chuckle rather than a real laugh, so C2 drops to 3. C4 and C5
+     stay 5 — perfectly tight and universal.
 
-Winner: F — the reply-all recursion. It is the tightest line of the set,
-every word earns its place, and the punchline is the sentence itself:
-declining the thread is the very act the thread is about.
+Fresh reviser candidates (score = [c1, c2, c3, c4, c5], total /25):
+
+  R1. "I wrote my resignation in the meeting notes and my manager liked
+      the formatting."
+      [5, 4, 5, 5, 4] = 23 — WINNER. The punchline lands on "liked the
+      formatting": the manager ignores the resignation entirely and
+      praises the layout. A real laugh, a twist no practised reader has
+      met, and every word works.
+  R2. "I muted myself on the call and have never felt more heard."
+      [5, 4, 4, 5, 5] = 23 — sharp and true, but the mute-button gag is
+      more familiar than R1's twist.
+  R3. "I CC'd my manager to prove I was working, and now she CC's me to
+      prove she is."
+      [5, 4, 4, 5, 4] = 22 — a neat CC-escalation loop, but it echoes
+      F's self-referential trick with less surprise.
+  R4. "I put my headphones on to signal do not disturb, and my manager
+      took it as an invitation."
+      [5, 4, 3, 5, 5] = 22 — very relatable, but the headphones-as-a-signal
+      setup is already a known office observation.
+  R5. "The office plant outlasted three managers, two restructures, and
+      my will to live."
+      [5, 4, 4, 4, 4] = 21 — funny escalation, but the wording is looser
+      and the plant gag is not new.
+  R6. "I joined the call from the car, the kitchen, and once from a
+      dentist chair, and nobody noticed."
+      [5, 4, 4, 4, 4] = 21 — vivid hybrid-work image, but it reads as an
+      anecdote that needs a beat to land.
+  R7. "My out-of-office reply is the most honest document I have written
+      all year."
+      [5, 3, 4, 5, 4] = 21 — a nice sting, but the laugh is mild, closer
+      to a wry observation than a joke.
+
+Pairwise verdicts (judge's rule: first criterion where the lines differ
+decides, unless a later one differs by much more):
+  R1 vs F: C1 ties 5-5, C2 4-3 for R1 — R1 WINS at C2, and C3 5-3
+      reinforces it. Only C5 favours F (5-4), by one point, not enough
+      to overturn. R1 CLEARLY BEATS F.
+  R2 vs F: C2 4-3 for R2 — R2 also beats F. R1 vs R2: C1/C2 tie, C3 5-4
+      for R1 — R1 wins.
+  R3/R4/R5/R6 vs F: all win at C2 (4-3). R7 vs F: C2 ties 3-3, C3 4-3
+      for R7 — R7 wins at C3.
+  Every reviser candidate beats F pairwise; the builder's line lost on
+  the laugh (C2) and on freshness (C3) in every comparison.
+
+DECISION: REPLACE F with R1 — "I wrote my resignation in the meeting
+notes and my manager liked the formatting." (80 chars). It is the
+strongest line in the combined set: the only one scoring 4+ on C2 and
+5 on C3 while staying perfectly tight (C4 5).
 """
 
 import os
 import sys
 
-JOKE = "I replied-all to decline the reply-all thread about replying-all."
+JOKE = "I wrote my resignation in the meeting notes and my manager liked the formatting."
 
 MIN_CHARS = 1
 MAX_CHARS = 200

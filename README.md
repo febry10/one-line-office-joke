@@ -7,10 +7,16 @@ closes 2026-12-04 09:40 WIB).
 
 ## The joke
 
-> I replied-all to decline the reply-all thread about replying-all.
+> I wrote my resignation in the meeting notes and my manager liked the formatting.
 
-65 characters, one line, no setup, no explained punchline — the only way
-to escape the reply-all thread is to reply-all.
+80 characters, one line, no setup, no explained punchline — the manager
+ignores the resignation entirely and praises the layout instead.
+
+Picked by an independent reviser (mock-judge round) over the builder's
+reply-all line: the reply-all recursion is clever but reply-all is a
+well-worn office gag and the line earns a smile rather than a laugh,
+while this line scores 4 on the laugh and 5 on freshness. Full scoring
+table in `main.py`.
 
 ## How it works
 
